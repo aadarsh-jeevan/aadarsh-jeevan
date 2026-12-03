@@ -11,7 +11,7 @@ Now, as founder of [Elysian Trails](https://elysiantrails.com), I build engineer
 | Project | What it is | Status |
 | --- | --- | --- |
 | [**Follow the Sun**](https://github.com/aadarsh-jeevan/follow-the-sun) | Solar monitoring and O&M training kit: 3D-printed parts, ESP32 logger, year-long simulation | Designed and simulated; prototype in build |
-| **Store Energy Twin** | Hour-by-hour energy model of retail stores and gyms across 9 Indian cities, with 8 fixes to test | Working model; repo coming soon |
+| [**Store Energy Twin**](https://github.com/aadarsh-jeevan/store-energy-twin) | Hour-by-hour energy model of retail stores and gyms across 9 Indian cities, with 8 fixes to test | Working model · [**try it live**](https://aadarsh-jeevan.github.io/store-energy-twin/) |
 | **Teaching labs** | Multi-site bill reconciliation and store audits, built on made-up data for teams to rebuild | Coming soon |
 
 ### How I work

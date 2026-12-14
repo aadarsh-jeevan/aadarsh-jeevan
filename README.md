@@ -13,6 +13,8 @@ Now, as co-founder of [Elysian Trails](https://elysiantrails.com), I build engin
 | [**Follow the Sun**](https://github.com/aadarsh-jeevan/follow-the-sun) | Solar monitoring and O&M training kit: 3D-printed parts, ESP32 logger, year-long simulation | Designed and simulated; prototype in build |
 | [**Store Energy Twin**](https://github.com/aadarsh-jeevan/store-energy-twin) | Hour-by-hour energy model of retail stores and gyms across 9 Indian cities, with 8 fixes to test | Working model · [**try it live**](https://aadarsh-jeevan.github.io/store-energy-twin/) |
 | [**DG Backup Twin**](https://github.com/aadarsh-jeevan/dg-backup-twin) | A store's diesel generator backup: loading, units per litre, cost per unit, and the fixes that bring it down | Working model · [**try it live**](https://aadarsh-jeevan.github.io/dg-backup-twin/) |
+| [**Demand Controller Twin**](https://github.com/aadarsh-jeevan/demand-controller-twin) | A powerloom unit's 20 kW line: a month of 15-minute meter slots, a controller that trips looms, and whether it pays | Working model · [**try it live**](https://aadarsh-jeevan.github.io/demand-controller-twin/) |
+| [**LT Bill and Penalty Calculator**](https://github.com/aadarsh-jeevan/lt-bill-calculator) | What crossing 20 kW does to a small industrial bill: demand charge, kVAh billing, power factor, 24 months of cost | Working model · [**try it live**](https://aadarsh-jeevan.github.io/lt-bill-calculator/) |
 | [**Building with AI**](https://github.com/aadarsh-jeevan/building-with-ai) | Case studies: how I direct AI to build real systems, and how I verify the output | Case studies |
 | **Teaching labs** | Multi-site bill reconciliation and store audits, built on made-up data for teams to rebuild | Coming soon |
 
